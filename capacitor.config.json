@@ -1,0 +1,8 @@
+{
+  "appId": "com.luna.life",
+  "appName": "Luna's Life",
+  "webDir": "www",
+  "backgroundColor": "#1a1f2b",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}

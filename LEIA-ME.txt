@@ -1,0 +1,4 @@
+Suba TODOS estes arquivos na raiz do repositorio (nenhuma pasta).
+Depois crie o arquivo .github/workflows/build-apk.yml (veja o conteudo em build-apk.yml)
+via Add file > Create new file, digitando o nome com as barras e colando o conteudo.
+Aba Actions > Build APK > baixe LunasLife-apk.
